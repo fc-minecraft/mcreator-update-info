@@ -1,9 +1,9 @@
-2026144313
-281026
-WIN https://storage-1265.s3hoster.by/funcodeby/lesson/c398/l6704/eab8682c-f5d5-4fc0-907d-4e6a41f33c6d.exe
-MAC64 https://storage-1265.s3hoster.by/funcodeby/lesson/c398/l6704/9a08e787-e573-4ff6-9a64-ac57eece3230.dmg
-MACARM https://storage-1265.s3hoster.by/funcodeby/lesson/c398/l6704/aa514318-5ad8-42e6-b862-c72115298764.dmg
-LINUX https://storage-1265.s3hoster.by/funcodeby/lesson/c398/l6704/27ae86c6-84f6-4b4a-a45d-983eeb508f7b.gz
+2026152309
+231226
+WIN https://storage-1265.s3hoster.by/funcodeby/lesson/c398/l6704/12c00f15-07fe-4b99-aa07-7143c58d9841.exe
+MAC64 https://storage-1265.s3hoster.by/funcodeby/lesson/c398/l6704/2127cd96-a033-4ea2-b15a-1304426ac861.dmg
+MACARM https://storage-1265.s3hoster.by/funcodeby/lesson/c398/l6704/f8319193-1451-4e5b-bd3e-d49cf47cada3.dmg
+LINUX https://storage-1265.s3hoster.by/funcodeby/lesson/c398/l6704/8db1f79c-b4fa-4b5c-8ac4-86ff5396674e.gz
 SHA256_WIN a757aa728a6af56f1f707ee2788c7258cb704df1f74c2666ded5b0dfeaa027e2
 SHA256_MAC64 57d6f33eeb4992fc9c9d85e4595824178e497b261ea4bfc50f1f6a5a1cc91db9
 SHA256_MACARM 991d48a42bc44afbc543bcf3962c475b938efc1d9a0883ab313cfe903d7f3596
